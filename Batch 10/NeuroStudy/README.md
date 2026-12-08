@@ -39,11 +39,7 @@ running. The interactive chat sends the generated session summary and chat
 messages to the Groq API. Do not use it with data you are not permitted to
 share with that service.
 
-## Privacy and interpretation
-
-Participant workbooks, processed data, local participant/activity mappings,
-generated models and reports, virtual environments, and `.env` credentials are
-excluded from Git. Do not commit participant data or API keys.
+## Interpretation
 
 Focus, distraction, fatigue, and retention values are experimental heuristics,
 not validated EEG assessments. They must not be used for medical or diagnostic
